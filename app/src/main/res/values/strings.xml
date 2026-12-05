@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">SoftCam</string>
+    <string name="permission_camera_title">Akses Kamera Diperlukan</string>
+    <string name="permission_camera_desc">SoftCam membutuhkan izin kamera untuk pratinjau jendela bidik langsung dan mengambil foto serta video.</string>
+    <string name="permission_audio_desc">Izin mikrofon dibutuhkan untuk merekam suara pada mode Video dan Cinematic.</string>
+    <string name="permission_grant_button">Izinkan Kamera</string>
+    <string name="permission_settings_button">Buka Pengaturan</string>
+    <string name="cd_flash_button">Ubah mode flash</string>
+    <string name="cd_live_photo_toggle">Toggle Live Photo</string>
+    <string name="cd_quick_settings">Buka pengaturan cepat</string>
+    <string name="cd_smooth_preferences">Buka Preferensi SoftCam</string>
+    <string name="cd_shutter_button">Tombol shutter kamera</string>
+    <string name="cd_switch_camera">Ganti kamera depan atau belakang</string>
+    <string name="cd_gallery_thumb">Buka galeri SoftCam</string>
+    <string name="cd_pro_controls">Buka kontrol Pro manual</string>
+    <string name="cd_close">Tutup</string>
+    <string name="cd_share">Bagikan media</string>
+    <string name="cd_delete">Hapus media</string>
+    <string name="ae_af_locked">AE/AF LOCK</string>
+    <string name="live_badge">LIVE</string>
+    <string name="eis_badge">EIS</string>
+    <string name="macro_badge">MAKRO</string>
+    <string name="smooth_prefs_title">Preferensi SoftCam</string>
+    <string name="gallery_title">Galeri SoftCam</string>
+    <string name="gallery_empty">Belum ada foto atau video yang diambil</string>
+    <string name="gallery_live_hint">Tahan lama untuk memutar Live Photo</string>
+    <string name="eis_crop_note">EIS aktif memangkas sedikit bidang pandang (~10–18%) untuk meredam guncangan secara elektronik.</string>
+</resources>

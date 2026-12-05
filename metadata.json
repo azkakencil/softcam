@@ -1,0 +1,9 @@
+{
+  "name": "SoftCam",
+  "description": "Fluid Glass dark-mode camera app inspired by iOS with EIS, Live Photo Motion Photos, 0.6x Ultra-Wide, SoftCam preferences, and Pro controls.",
+  "requestFramePermissions": [
+    "CAMERA",
+    "RECORD_AUDIO"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
